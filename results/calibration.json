@@ -1,0 +1,12 @@
+{
+ "temperature": 1.042989042657923,
+ "nll_before": 0.36767259869824864,
+ "nll_after": 0.3674263834421057,
+ "n_detections": 3145,
+ "n_tp": 1031,
+ "at_bound": false,
+ "method": "confidence_logit",
+ "fit_split": "calibration",
+ "fit_scope": "driving",
+ "fit_score_threshold": 0.05
+}
