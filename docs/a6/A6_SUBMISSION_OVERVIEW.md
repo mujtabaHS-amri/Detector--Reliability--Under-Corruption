@@ -1,16 +1,16 @@
 # A6 Operational Demonstration and Code Package
 
-**Project:** Detector Reliability under Corruption  
-**Team:** Spiders  
-**Members:** Mujtaba Ali Abd Ali and Mohammed Hayder Hadi  
-**Course:** Sinor Project  
+**Project:** Detector Reliability under Corruption
+**Team:** Spiders
+**Members:** Mujtaba Ali Abd Ali and Mohammed Hayder Hadi
+**Course:** Sinor Project
 **Prepared:** 3 December 2026
 
 ## Submission links
 
 - **GitHub repository:** https://github.com/mujtabaHS-amri/Detector--Reliability--Under-Corruption
 - **Source package:** `Detector--Reliability--Under-Corruption_A6_Source.zip` (the accompanying ZIP)
-- **Local checkout reviewed:** branch `main`, commit `9535ec5`. No `v1.0` tag exists in that local checkout. The GitHub remote and published tag could not be checked from this environment because GitHub DNS did not resolve.
+- **Current GitHub CI:** [successful run #12](https://github.com/mujtabaHS-amri/Detector--Reliability--Under-Corruption/actions/runs/46998904272) for Python 3.10 and 3.12. The run predates the development dependency update that enables all corruption-parity tests; a follow-up CI run is pending.
 
 ## What this release contains
 
@@ -57,7 +57,7 @@ python scripts/run_all.py
 detrel plots
 ```
 
-The full evaluation downloads the permitted COCO annotations and selected images on first run. Do not include those images or private caches in a public source package. The test and coverage command is designed for CPU use; save its actual output, Python/OS versions, and exact commit hash with the submission.
+The full evaluation downloads the permitted COCO annotations and selected images on first run. Do not include those images or private caches in a public source package. The test and coverage command is designed for CPU use. A fresh Windows/Python 3.12.14 run on 3 December 2026 passed 226 tests with 0 failures and 0 skips, with 96% overall coverage. Ruff lint and format checks passed. See `A6_TEST_EVIDENCE.md` for the commands and the limitation that the GitHub CI run predates the parity-test dependency update.
 
 ## A6 evidence and demonstration
 
@@ -76,11 +76,10 @@ The charter assigns Mujtaba Ali Abd Ali coordination/documentation responsibilit
 
 ## Release checklist still requiring team action
 
-1. Run the clean install and fresh automated tests/coverage; save the exact output and current CI link.
+1. Re-run GitHub Actions after the development dependency update and add the successful matrix run link.
 2. Confirm the instructor's access to the public repository.
-3. Create and publish the required `v1.0` release tag only after confirming the intended release commit and project scope.
+3. Create and publish a `v1.0` release only after confirming the intended release commit and resolving the A2 Must requirement scope.
 4. Confirm with the instructor whether A2's unimplemented Must requirements were formally descoped or must be completed. Do not describe them as passed.
 5. Rehearse and deliver the live demonstration; add each member's real contribution links and prepare for individual questions.
 
-This package documents the available work and identifies the evidence gaps. It does not claim a current test run, a published release tag, a completed live demonstration, or work that is not present in the supplied repository.
-
+This package documents the available work and identifies the evidence gaps. The local automated test and lint results are current as recorded above; the full COCO pipeline was not rerun for this verification, the live demonstration has not been delivered, and a published release tag does not exist.

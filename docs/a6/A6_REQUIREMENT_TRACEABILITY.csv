@@ -1,18 +1,18 @@
-ID,Requirement / acceptance item,Status against the supplied v1.0 source,Evidence,What to show or finish
-A6-01,Clean install from README,Instructions documented; fresh install not verified here.,README.md; pyproject.toml,Run on clean machine and record Python/OS/result.
-A6-02,CPU unit tests and coverage,Historical 102 passing tests recorded; fresh run and total coverage unavailable.,tests/; docs/DECISIONS.md; .github/workflows/ci.yml,Capture current pytest-cov and CI output.
-A6-03,Fixed split verification,Implemented in v1.0; fresh execution should be shown.,results/split.json; tests/test_data.py; scripts/run_all.py,Run split validation.
-A6-04,Deterministic corruptions,Implemented; historical parity tests recorded.,src/detrel/corruptions.py; tests/test_corruptions.py; docs/DECISIONS.md,Demonstrate fixed seed/input determinism.
-A6-05,Detection matching and metrics,Implemented in baseline; source tests and result files supplied.,src/detrel/matching.py; src/detrel/metrics.py; tests/,Show matching and metric results.
-A6-06,Accuracy/calibration with image bootstrap intervals,Baseline result artifacts supplied; no new all-method comparison.,results/summary.csv; results/reliability.csv,Show condition-level baseline results and intervals.
-A6-07,Clean-data temperature scaling,Implemented in v1.0 baseline.,src/detrel/calibration.py; results/calibration.json; tests/test_calibration.py,Compare raw and scaled confidence; explain ranking preservation.
-A6-08,Independent full-run reproducibility,README records two byte-identical historical runs; fresh reconfirmation pending.,README.md; results/run_info.json; docs/DECISIONS.md,Show current run metadata and compare output hashes.
-A6-09,Regenerate figures from result tables,Implemented in baseline.,src/detrel/plots.py; tests/test_plots.py; results/figures/,Regenerate plots without re-running detector.
-FR1 (Must),Global Platt scaling,Not implemented in supplied v1.0 source; proposal/sprint reports defer scope.,A2 requirements; README next steps; A4 reports,Confirm with instructor whether this Must requirement remains in scope.
-FR2 (Must),Isotonic or histogram calibration,Not implemented in supplied v1.0 source.,A2 requirements; README next steps; A4 reports,Confirm scope and implementation status.
-FR3 (Must),Image-condition recognition at proposed accuracy,Not implemented or evidenced in supplied source/results.,A2 requirements; A4 reports,Confirm scope; no confusion matrix/evidence in archive.
-FR4 (Must),Condition-specific calibrator selection,Not implemented in supplied v1.0 source.,A2 requirements; A4 reports,Confirm scope and acceptance evidence.
-FR5 (Should),Image-only false-negative alert,Not implemented or evidenced in supplied source/results.,A2 requirements; A4 reports,Do not present as implemented.
-FR6 (Must),Bootstrap metrics for all methods and conditions,Partially evidenced: baseline method results exist; proposed comparison is absent.,results/summary.csv; results/reliability.csv; A2 requirements,Show baseline only and state the limitation.
-FR7 (Could),Sliding-window calibration monitor,Not implemented or evidenced in supplied source/results.,A2 requirements; A4 reports,Do not present as implemented.
-FR8 (Must),Calibration preserves ordering and mAP tolerance,Supported for temperature-scaling baseline in source/historical tests; fresh test pending.,src/detrel/calibration.py; tests/test_calibration.py,Re-run tests; other proposed calibrators absent.
+ID,Requirement / acceptance item,Status against the supplied v1.0 source,Evidence,What to show or finish
+A6-01,Clean install from README,Development install completed locally on Windows/Python 3.12.14.,README.md; pyproject.toml,Show install command and result.
+A6-02,CPU unit tests and coverage,226 passed; 0 failed; 0 skipped; 96% local coverage. CI #12 passed Python 3.10 and 3.12 before parity tests were enabled in dev dependencies.,tests/; .github/workflows/ci.yml; docs/a6/A6_TEST_EVIDENCE.md,Re-run CI after the development dependency update.
+A6-03,Fixed split verification,Implemented and included in run pipeline.,results/split.json; tests/test_data.py; scripts/run_all.py,Demonstrate split validation.
+A6-04,Deterministic corruptions,Implemented; parity tests run locally with imagecorruptions 1.1.2.,src/detrel/corruptions.py; tests/test_corruptions.py,Demonstrate fixed seed/input determinism.
+A6-05,Detection matching and metrics,Implemented in baseline and covered by source tests.,src/detrel/matching.py; src/detrel/metrics.py; tests/,Show matching and metric results.
+A6-06,Accuracy/calibration with image bootstrap intervals,Baseline artifacts provide results; the proposed all-method comparison is absent.,results/summary.csv; results/reliability.csv,Show baseline results and state this limitation.
+A6-07,Clean-data temperature scaling,Implemented in baseline and covered by tests.,src/detrel/calibration.py; results/calibration.json; tests/test_calibration.py,Compare raw and scaled confidence and explain ranking preservation.
+A6-08,Independent full-run reproducibility,README records two historical byte-identical runs; not repeated in this local test-only verification.,README.md; results/run_info.json; docs/DECISIONS.md,Show run metadata and compare output hashes if rerunning.
+A6-09,Regenerate figures from result tables,Implemented in baseline and covered by tests.,src/detrel/plots.py; tests/test_plots.py; results/figures/,Regenerate plots without rerunning detector.
+FR1 (Must),Global Platt scaling,Not implemented in supplied v1.0 source; scope was deferred.,A2 requirements; README next steps; A4 reports,Confirm with instructor whether this Must requirement remains in scope.
+FR2 (Must),Isotonic or histogram calibration,Not implemented in supplied v1.0 source.,A2 requirements; README next steps; A4 reports,Confirm scope and implementation status.
+FR3 (Must),Image-condition recognition at proposed accuracy,Not implemented or evidenced in supplied source/results.,A2 requirements; A4 reports,Confirm scope; no confusion matrix/evidence in archive.
+FR4 (Must),Condition-specific calibrator selection,Not implemented in supplied v1.0 source.,A2 requirements; README next steps; A4 reports,Confirm scope and implementation status.
+FR5 (Should),Image-only false-negative alert,Not implemented or evidenced in supplied source/results.,A2 requirements; A4 reports,Do not present as implemented.
+FR6 (Must),Bootstrap metrics for all methods and conditions,Partially evidenced: baseline method results exist; proposed comparison is absent.,results/summary.csv; results/reliability.csv; A2 requirements,Show baseline only and state limitation.
+FR7 (Could),Sliding-window calibration monitor,Not implemented or evidenced in supplied source/results.,A2 requirements; A4 reports,Do not present as implemented.
+FR8 (Must),Calibration preserves ordering and mAP tolerance,Supported for temperature-scaling baseline; other proposed calibrators are unavailable to assess.,src/detrel/calibration.py; tests/test_calibration.py,Local test suite passed; other proposed calibrators are absent.
