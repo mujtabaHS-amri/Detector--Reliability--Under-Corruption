@@ -10,7 +10,7 @@
 
 - **GitHub repository:** https://github.com/mujtabaHS-amri/Detector--Reliability--Under-Corruption
 - **Source package:** `Detector--Reliability--Under-Corruption_A6_Source.zip` (the accompanying ZIP)
-- **Current GitHub CI:** [successful run #12](https://github.com/mujtabaHS-amri/Detector--Reliability--Under-Corruption/actions/runs/46998904272) for Python 3.10 and 3.12. The run predates the development dependency update that enables all corruption-parity tests; a follow-up CI run is pending.
+- **Current GitHub CI:** [successful run #14](https://github.com/mujtabaHS-amri/Detector--Reliability--Under-Corruption/actions/runs/47004477750) for Python 3.10 and 3.12, including corruption-parity tests.
 
 ## What this release contains
 
@@ -57,7 +57,7 @@ python scripts/run_all.py
 detrel plots
 ```
 
-The full evaluation downloads the permitted COCO annotations and selected images on first run. Do not include those images or private caches in a public source package. The test and coverage command is designed for CPU use. A fresh Windows/Python 3.12.14 run on 3 December 2026 passed 226 tests with 0 failures and 0 skips, with 96% overall coverage. Ruff lint and format checks passed. See `A6_TEST_EVIDENCE.md` for the commands and the limitation that the GitHub CI run predates the parity-test dependency update.
+The full evaluation downloads the permitted COCO annotations and selected images on first run. Do not include those images or private caches in a public source package. The test and coverage command is designed for CPU use. A fresh Windows/Python 3.12.14 run on 3 December 2026 passed 226 tests with 0 failures and 0 skips, with 96% overall coverage. Ruff lint and format checks passed. See `A6_TEST_EVIDENCE.md` for the commands and the successful GitHub Actions matrix run.
 
 ## A6 evidence and demonstration
 
@@ -76,7 +76,7 @@ The charter assigns Mujtaba Ali Abd Ali coordination/documentation responsibilit
 
 ## Release checklist still requiring team action
 
-1. Re-run GitHub Actions after the development dependency update and add the successful matrix run link.
+1. GitHub Actions passed on Python 3.10 and 3.12 after the development dependency update.
 2. Confirm the instructor's access to the public repository.
 3. Create and publish a `v1.0` release only after confirming the intended release commit and resolving the A2 Must requirement scope.
 4. Confirm with the instructor whether A2's unimplemented Must requirements were formally descoped or must be completed. Do not describe them as passed.

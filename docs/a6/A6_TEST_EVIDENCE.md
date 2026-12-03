@@ -14,7 +14,7 @@ A clean local development install completed in the project virtual environment o
 | Formatting | `ruff format --check .` — passed; 32 files already formatted |
 | Local runtime | Windows, Python 3.12.14 |
 
-The current published GitHub Actions run for commit `ec032339215e6507e25ec9da1f510f691a1f4ed2` passed its Python 3.10 and 3.12 jobs (run #12, 1m 6s): [view run](https://github.com/mujtabaHS-amri/Detector--Reliability--Under-Corruption/actions/runs/46998904272). That run predates adding `imagecorruptions` to the development dependencies, so its optional parity tests were skipped. A new CI run is required after publishing this dependency update before claiming the full suite passed in CI.
+GitHub Actions run #14 for commit `fab7591076104ec5794b4ca1dbc5e0aff3433471` passed on Python 3.10 and 3.12 after adding `imagecorruptions` to development dependencies: [view run](https://github.com/mujtabaHS-amri/Detector--Reliability--Under-Corruption/actions/runs/47004477750). The workflow completed installation, Ruff lint, Ruff formatting, and pytest coverage checks in both matrix jobs (about 1m 17s total). The local run recorded the exact test count and coverage below; GitHub Actions confirms both jobs succeeded.
 
 ## Requirement-to-evidence table
 

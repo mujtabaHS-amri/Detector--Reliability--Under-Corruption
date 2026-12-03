@@ -1,6 +1,6 @@
 ID,Requirement / acceptance item,Status against the supplied v1.0 source,Evidence,What to show or finish
 A6-01,Clean install from README,Development install completed locally on Windows/Python 3.12.14.,README.md; pyproject.toml,Show install command and result.
-A6-02,CPU unit tests and coverage,226 passed; 0 failed; 0 skipped; 96% local coverage. CI #12 passed Python 3.10 and 3.12 before parity tests were enabled in dev dependencies.,tests/; .github/workflows/ci.yml; docs/a6/A6_TEST_EVIDENCE.md,Re-run CI after the development dependency update.
+A6-02,CPU unit tests and coverage,226 passed; 0 failed; 0 skipped; 96% local coverage. CI #12 passed Python 3.10 and 3.12 before parity tests were enabled in dev dependencies.,tests/; .github/workflows/ci.yml; docs/a6/A6_TEST_EVIDENCE.md,See A6_TEST_EVIDENCE.md and successful CI run #14.
 A6-03,Fixed split verification,Implemented and included in run pipeline.,results/split.json; tests/test_data.py; scripts/run_all.py,Demonstrate split validation.
 A6-04,Deterministic corruptions,Implemented; parity tests run locally with imagecorruptions 1.1.2.,src/detrel/corruptions.py; tests/test_corruptions.py,Demonstrate fixed seed/input determinism.
 A6-05,Detection matching and metrics,Implemented in baseline and covered by source tests.,src/detrel/matching.py; src/detrel/metrics.py; tests/,Show matching and metric results.
